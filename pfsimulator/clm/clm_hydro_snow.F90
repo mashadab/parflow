@@ -1,7 +1,7 @@
 !#include <misc.h>
 
 subroutine clm_hydro_snow(clm)
-
+! testing
 !=========================================================================
 !
 !  CLMCLMCLMCLMCLMCLMCLMCLMCL  A community developed and sponsored, freely   
