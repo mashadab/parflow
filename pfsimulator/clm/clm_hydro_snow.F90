@@ -48,7 +48,9 @@ subroutine clm_hydro_snow(clm)
        vol_liq(clm%snl+1 : 0),     & ! partial volume of liquid water in layer
        vol_ice(clm%snl+1 : 0),     & ! partial volume of ice lens in layer
        eff_porosity(clm%snl+1: 0), & ! effective porosity = porosity - vol_ice
-       qout_snowb                    ! rate of water out of snow bottom (mm/s)
+       qout_snowb,                 & ! rate of water out of snow bottom (mm/s)
+       s_eff,                      & ! NEW: effective saturation of mobile liquid
+       Kh                            ! NEW: hydraulic conductivity prefactor (m/s)
 
 !=== End Variable List ===================================================
 
@@ -82,27 +84,46 @@ subroutine clm_hydro_snow(clm)
         vol_liq(j) = min(eff_porosity(j),clm%h2osoi_liq(j)/(clm%dz(j)*denh2o))
      enddo
      
-     ! Capillary forces within snow are usually two or more orders of magnitude
-     ! less than those of gravity. Only gravity terms are considered. 
-     ! the genernal expression for water flow is "K * ss**3", however, 
-     ! no effective parameterization for "K".  Thus, a very simple consideration 
-     ! (not physically based) is introduced: 
-     ! when the liquid water of layer exceeds the layer's holding 
-     ! capacity, the excess meltwater adds to the underlying neighbor layer.
+     ! NEW: Darcy conductivity prefactor using d = 1 mm
+     Kh = denh2o*9.81_r8*(1.0e-3_r8*1.0e-3_r8/180._r8)/1.79e-3_r8
      
      qin = 0.
      do j= clm%snl+1, 0
         clm%h2osoi_liq(j) = clm%h2osoi_liq(j) + qin
+        ! NEW: refresh volumetric liquid after inflow from above
+        vol_liq(j) = min(eff_porosity(j),clm%h2osoi_liq(j)/(clm%dz(j)*denh2o))
         if (j <= -1) then
            ! No runoff over snow surface, just ponding on surface
            if (eff_porosity(j)<clm%wimp .OR. eff_porosity(j+1)<clm%wimp) then
               qout = 0.
            else
-              qout = max(dble(0.),(vol_liq(j)-clm%ssi*eff_porosity(j))*clm%dz(j))
-              qout = min(qout,(1.-vol_ice(j+1)-vol_liq(j+1))*clm%dz(j+1))
+              ! NEW: effective saturation of mobile liquid water
+              if (vol_liq(j) > clm%ssi*eff_porosity(j)) then
+                 s_eff = (vol_liq(j)-clm%ssi*eff_porosity(j)) /  &
+                      (eff_porosity(j)*(1.-clm%ssi))
+                 s_eff = max(dble(0.), min(dble(1.), s_eff))
+              else
+                 s_eff = 0.
+              endif
+              ! NEW: Darcy drainage, limited by available water and space below
+              qout = Kh*eff_porosity(j)**3*s_eff**2*clm%dtime
+              qout = min(qout, max(dble(0.), &
+                   (vol_liq(j)-clm%ssi*eff_porosity(j))*clm%dz(j)))
+              qout = min(qout, max(dble(0.), &
+                   (1.-vol_ice(j+1)-vol_liq(j+1))*clm%dz(j+1)))
            endif
         else
-           qout = max(dble(0.),(vol_liq(j)-clm%ssi*eff_porosity(j))*clm%dz(j))
+           ! NEW: bottom layer Darcy drainage to soil
+           if (vol_liq(j) > clm%ssi*eff_porosity(j)) then
+              s_eff = (vol_liq(j)-clm%ssi*eff_porosity(j)) /  &
+                   (eff_porosity(j)*(1.-clm%ssi))
+              s_eff = max(dble(0.), min(dble(1.), s_eff))
+           else
+              s_eff = 0.
+           endif
+           qout = Kh*eff_porosity(j)**3*s_eff**2*clm%dtime
+           qout = min(qout, max(dble(0.), &
+                (vol_liq(j)-clm%ssi*eff_porosity(j))*clm%dz(j)))
         endif
         qout = qout*1000.
         clm%h2osoi_liq(j) = clm%h2osoi_liq(j) - qout
