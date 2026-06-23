@@ -1,0 +1,234 @@
+ Start Time:                 10/ 1/1998  5: 0: 0
+ End Time:                   10/ 1/1999  4: 0: 0
+ Timestep (sec):                   3600
+ CLM startcode:                       2
+ CLM IC Source:                       2
+ Number of Columns:                  41
+ Number of Rows:                     41
+ Veg Class Scheme:                    0
+ Number of Veg Classes:              18
+ Maximum tile per grid:               0
+ Min area for tile (%):              0.0000000000
+ Undefined Value:                    0.0000000000
+ Total Model Tiles:                   0
+ Veg Tile Spec File:         drv_vegm.alluv.dat  
+ Veg Type Parameter Values:  drv_vegp.dat        
+ CLM 1D Met input file:      narr_1hr.dat        
+ CLM 1D Output File:         clm_out.txt         
+ CLM 1D Para Output File:    clm_para_out.dat    
+ CLM active restart file:    clm.rst.            
+
+ Number of Soil Layers               10
+ Max number of snow layers            5
+ Critical Rain/Snow Temp:            2.5000000000
+
+ Average Latitude:                            NaN
+ Average Longitude:                           NaN
+ Average Wind Obs. Height                     NaN
+ Average Temp Obs. Height:                    NaN
+ Average Humid Obs. Height:                   NaN
+ Average Max Allowed Dew                      NaN
+ Average Veg Index                            NaN
+ Average Aero Rough Length                    NaN
+ Average Displacement Height                  NaN
+ Average Leaf Dimension                       NaN
+ Average Stem Area Index                      NaN
+ Average High WTable Fract:                   NaN
+ Average Max Transp 100%Veg:                  NaN
+ Average Wilting Point:                       NaN
+ Average Irr Snow Sat:                        NaN
+ Average Imp Porosity:                        NaN
+ Average Ponding Depth:                       NaN
+ Average Vert Scale Factor:                   NaN
+ Average KSAT Scale decreas:                  NaN
+ Average Soil Color:                          NaN
+ Average Soil Rough Length:                   NaN
+ Average Snow Rough Length:                   NaN
+ Average Under Canopy DCoef:                  NaN
+
+ Note: IC values below are after first model timestep
+
+ Average Initial Surf Temp:                   NaN
+ Average Initial Leaf Temp:                   NaN
+ Average Initial Snow Water:                  NaN
+ Average Initial Snow Age:                    NaN
+ Average Initial Snow Depth:                  NaN
+ Average Initial Intercept:                   NaN
+ Average LayT to SurfT Fact:                  NaN
+ Average Crank Nichol Fact:                   NaN
+ Average Num of Snow Layers:                  NaN
+ Maximum leaf area index                      NaN
+ Minimum leaf area index                      NaN
+ Restrict min of soil poten                        NaN
+ ROOTA                                        NaN
+ ROOTB                                        NaN
+
+Average Hydro Cond at Sat   lay:   1                  NaN
+Average Soil Void Fract     lay:   1                  NaN
+Average Min Soil Suction    lay:   1                  NaN
+Percent SAND                lay:   1                  NaN
+Percent CLAY                lay:   1                  NaN
+Clapp and Horn "b" para     lay:   1                  NaN
+Heat cap of soil soilds     lay:   1                  NaN
+Thermal conduct of soil min lay:   1                  NaN
+Thermal conduct sat soil    lay:   1                  NaN
+Thermal conduct dry soil    lay:   1                  NaN
+Average Depth Soil          lay:   1                  NaN
+Average Thick Soil          lay:   1                  NaN
+Average Init Temp           lay:   1                  NaN
+Average Init Water          lay:   1                  NaN
+Average Init Ice            lay:   1                  NaN
+Root Fraction               lay:   1                  NaN
+
+Average Hydro Cond at Sat   lay:   2                  NaN
+Average Soil Void Fract     lay:   2                  NaN
+Average Min Soil Suction    lay:   2                  NaN
+Percent SAND                lay:   2                  NaN
+Percent CLAY                lay:   2                  NaN
+Clapp and Horn "b" para     lay:   2                  NaN
+Heat cap of soil soilds     lay:   2                  NaN
+Thermal conduct of soil min lay:   2                  NaN
+Thermal conduct sat soil    lay:   2                  NaN
+Thermal conduct dry soil    lay:   2                  NaN
+Average Depth Soil          lay:   2                  NaN
+Average Thick Soil          lay:   2                  NaN
+Average Init Temp           lay:   2                  NaN
+Average Init Water          lay:   2                  NaN
+Average Init Ice            lay:   2                  NaN
+Root Fraction               lay:   2                  NaN
+
+Average Hydro Cond at Sat   lay:   3                  NaN
+Average Soil Void Fract     lay:   3                  NaN
+Average Min Soil Suction    lay:   3                  NaN
+Percent SAND                lay:   3                  NaN
+Percent CLAY                lay:   3                  NaN
+Clapp and Horn "b" para     lay:   3                  NaN
+Heat cap of soil soilds     lay:   3                  NaN
+Thermal conduct of soil min lay:   3                  NaN
+Thermal conduct sat soil    lay:   3                  NaN
+Thermal conduct dry soil    lay:   3                  NaN
+Average Depth Soil          lay:   3                  NaN
+Average Thick Soil          lay:   3                  NaN
+Average Init Temp           lay:   3                  NaN
+Average Init Water          lay:   3                  NaN
+Average Init Ice            lay:   3                  NaN
+Root Fraction               lay:   3                  NaN
+
+Average Hydro Cond at Sat   lay:   4                  NaN
+Average Soil Void Fract     lay:   4                  NaN
+Average Min Soil Suction    lay:   4                  NaN
+Percent SAND                lay:   4                  NaN
+Percent CLAY                lay:   4                  NaN
+Clapp and Horn "b" para     lay:   4                  NaN
+Heat cap of soil soilds     lay:   4                  NaN
+Thermal conduct of soil min lay:   4                  NaN
+Thermal conduct sat soil    lay:   4                  NaN
+Thermal conduct dry soil    lay:   4                  NaN
+Average Depth Soil          lay:   4                  NaN
+Average Thick Soil          lay:   4                  NaN
+Average Init Temp           lay:   4                  NaN
+Average Init Water          lay:   4                  NaN
+Average Init Ice            lay:   4                  NaN
+Root Fraction               lay:   4                  NaN
+
+Average Hydro Cond at Sat   lay:   5                  NaN
+Average Soil Void Fract     lay:   5                  NaN
+Average Min Soil Suction    lay:   5                  NaN
+Percent SAND                lay:   5                  NaN
+Percent CLAY                lay:   5                  NaN
+Clapp and Horn "b" para     lay:   5                  NaN
+Heat cap of soil soilds     lay:   5                  NaN
+Thermal conduct of soil min lay:   5                  NaN
+Thermal conduct sat soil    lay:   5                  NaN
+Thermal conduct dry soil    lay:   5                  NaN
+Average Depth Soil          lay:   5                  NaN
+Average Thick Soil          lay:   5                  NaN
+Average Init Temp           lay:   5                  NaN
+Average Init Water          lay:   5                  NaN
+Average Init Ice            lay:   5                  NaN
+Root Fraction               lay:   5                  NaN
+
+Average Hydro Cond at Sat   lay:   6                  NaN
+Average Soil Void Fract     lay:   6                  NaN
+Average Min Soil Suction    lay:   6                  NaN
+Percent SAND                lay:   6                  NaN
+Percent CLAY                lay:   6                  NaN
+Clapp and Horn "b" para     lay:   6                  NaN
+Heat cap of soil soilds     lay:   6                  NaN
+Thermal conduct of soil min lay:   6                  NaN
+Thermal conduct sat soil    lay:   6                  NaN
+Thermal conduct dry soil    lay:   6                  NaN
+Average Depth Soil          lay:   6                  NaN
+Average Thick Soil          lay:   6                  NaN
+Average Init Temp           lay:   6                  NaN
+Average Init Water          lay:   6                  NaN
+Average Init Ice            lay:   6                  NaN
+Root Fraction               lay:   6                  NaN
+
+Average Hydro Cond at Sat   lay:   7                  NaN
+Average Soil Void Fract     lay:   7                  NaN
+Average Min Soil Suction    lay:   7                  NaN
+Percent SAND                lay:   7                  NaN
+Percent CLAY                lay:   7                  NaN
+Clapp and Horn "b" para     lay:   7                  NaN
+Heat cap of soil soilds     lay:   7                  NaN
+Thermal conduct of soil min lay:   7                  NaN
+Thermal conduct sat soil    lay:   7                  NaN
+Thermal conduct dry soil    lay:   7                  NaN
+Average Depth Soil          lay:   7                  NaN
+Average Thick Soil          lay:   7                  NaN
+Average Init Temp           lay:   7                  NaN
+Average Init Water          lay:   7                  NaN
+Average Init Ice            lay:   7                  NaN
+Root Fraction               lay:   7                  NaN
+
+Average Hydro Cond at Sat   lay:   8                  NaN
+Average Soil Void Fract     lay:   8                  NaN
+Average Min Soil Suction    lay:   8                  NaN
+Percent SAND                lay:   8                  NaN
+Percent CLAY                lay:   8                  NaN
+Clapp and Horn "b" para     lay:   8                  NaN
+Heat cap of soil soilds     lay:   8                  NaN
+Thermal conduct of soil min lay:   8                  NaN
+Thermal conduct sat soil    lay:   8                  NaN
+Thermal conduct dry soil    lay:   8                  NaN
+Average Depth Soil          lay:   8                  NaN
+Average Thick Soil          lay:   8                  NaN
+Average Init Temp           lay:   8                  NaN
+Average Init Water          lay:   8                  NaN
+Average Init Ice            lay:   8                  NaN
+Root Fraction               lay:   8                  NaN
+
+Average Hydro Cond at Sat   lay:   9                  NaN
+Average Soil Void Fract     lay:   9                  NaN
+Average Min Soil Suction    lay:   9                  NaN
+Percent SAND                lay:   9                  NaN
+Percent CLAY                lay:   9                  NaN
+Clapp and Horn "b" para     lay:   9                  NaN
+Heat cap of soil soilds     lay:   9                  NaN
+Thermal conduct of soil min lay:   9                  NaN
+Thermal conduct sat soil    lay:   9                  NaN
+Thermal conduct dry soil    lay:   9                  NaN
+Average Depth Soil          lay:   9                  NaN
+Average Thick Soil          lay:   9                  NaN
+Average Init Temp           lay:   9                  NaN
+Average Init Water          lay:   9                  NaN
+Average Init Ice            lay:   9                  NaN
+Root Fraction               lay:   9                  NaN
+
+Average Hydro Cond at Sat   lay:  10                  NaN
+Average Soil Void Fract     lay:  10                  NaN
+Average Min Soil Suction    lay:  10                  NaN
+Percent SAND                lay:  10                  NaN
+Percent CLAY                lay:  10                  NaN
+Clapp and Horn "b" para     lay:  10                  NaN
+Heat cap of soil soilds     lay:  10                  NaN
+Thermal conduct of soil min lay:  10                  NaN
+Thermal conduct sat soil    lay:  10                  NaN
+Thermal conduct dry soil    lay:  10                  NaN
+Average Depth Soil          lay:  10                  NaN
+Average Thick Soil          lay:  10                  NaN
+Average Init Temp           lay:  10                  NaN
+Average Init Water          lay:  10                  NaN
+Average Init Ice            lay:  10                  NaN
+Root Fraction               lay:  10                  NaN

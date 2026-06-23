@@ -86,6 +86,7 @@ subroutine clm_hydro_snow(clm)
      
      ! NEW: Darcy conductivity prefactor using d = 1 mm
      Kh = denh2o*9.81_r8*(1.0e-3_r8*1.0e-3_r8/180._r8)/1.79e-3_r8
+     !Kh = denh2o*9.81_r8*(1.0e-3_r8*1.0e-3_r8/180._r8)/1.79e-3_r8
      
      qin = 0.
      do j= clm%snl+1, 0
